@@ -1,0 +1,385 @@
+[
+ {
+  "ad": "Bütünleşik süreç",
+  "ozgun": "Integrative Process",
+  "en": 1,
+  "on": [],
+  "kr": [
+   {
+    "ad": "Bütünleşik süreç",
+    "ozgun": "Integrative Process",
+    "en": 1,
+    "sart": "Ön tasarımdan önce basit bir enerji analizi (yönlenme, kabuk, gölgeleme, sistem seçenekleri) ve su bütçesi (iç, dış kullanım, yağmur suyu) yapılmalı ve bunların tasarım kararlarını nasıl etkilediği yazılmalı."
+   }
+  ]
+ },
+ {
+  "ad": "Konum ve ulaşım",
+  "ozgun": "Location and Transportation",
+  "en": 16,
+  "on": [],
+  "kr": [
+   {
+    "ad": "Hassas arazinin korunması",
+    "ozgun": "Sensitive Land Protection",
+    "en": 1,
+    "sart": "Yapı daha önce yapılaşmış arazide olmalı ya da şu alanlardan kaçınılmalı: birinci sınıf tarım arazisi, 100 yıllık taşkın alanı, nesli tehlikedeki türlerin yaşam alanı, sulak alana 30 m, su kıyısına 15 m."
+   },
+   {
+    "ad": "Öncelikli bölgede yer seçimi",
+    "ozgun": "High Priority Site",
+    "en": 2,
+    "sart": "Tarihî bölge, öncelikli kalkınma bölgesi ya da kirlenmiş (temizlenmesi gereken) arazi üzerinde yapılmalı."
+   },
+   {
+    "ad": "Çevre yoğunluğu ve karma kullanım",
+    "ozgun": "Surrounding Density and Diverse Uses",
+    "en": 5,
+    "sart": "(1) 400 m yarıçaptaki yapılaşma yoğunluğu belirli eşiği aşarsa 2–3 puan; (2) 800 m yürüme mesafesinde 4–7 farklı kullanım (market, eczane, banka, lokanta, okul, park...) varsa 1, 8 ve üstü varsa 2 puan."
+   },
+   {
+    "ad": "Nitelikli toplu taşımaya erişim",
+    "ozgun": "Access to Quality Transit",
+    "en": 5,
+    "sart": "Girişten 400 m yürüme mesafesinde otobüs durağı (raylı sistemde 800 m) olmalı. Puan, bu duraklardan kalkan günlük sefer sayısına göre verilir: hafta içi en az ≈ 72 sefer 1 puan, sefer arttıkça 5 puana kadar."
+   },
+   {
+    "ad": "Bisiklet olanakları",
+    "ozgun": "Bicycle Facilities",
+    "en": 1,
+    "sart": "Girişe 30 m içinde ziyaretçi bisiklet parkı (en az 4), çalışanların %5'i kadar kapalı bisiklet yeri (en az 4) ve her 100 çalışana 1 duş; ayrıca 180 m içinde bisiklet ağına bağlantı."
+   },
+   {
+    "ad": "Otopark alanının küçültülmesi",
+    "ozgun": "Reduced Parking Footprint",
+    "en": 1,
+    "sart": "Otopark kapasitesi, ofisler için kabul edilen referans orana göre en az %40 az olmalı."
+   },
+   {
+    "ad": "Elektrikli araçlar",
+    "ozgun": "Electric Vehicles",
+    "en": 1,
+    "sart": "Otopark yerlerinin %5'ine, ama en az 2 yere elektrikli araç şarj ünitesi konmalı."
+   }
+  ]
+ },
+ {
+  "ad": "Sürdürülebilir arazi",
+  "ozgun": "Sustainable Sites",
+  "en": 10,
+  "on": [
+   {
+    "ad": "İnşaat kirliliğinin önlenmesi",
+    "ozgun": "Construction Activity Pollution Prevention",
+    "sart": "Şantiyede toprak erozyonu, çamur ve toz kontrol planı."
+   }
+  ],
+  "kr": [
+   {
+    "ad": "Arazi analizi",
+    "ozgun": "Site Assessment",
+    "en": 1,
+    "sart": "Tasarımdan önce arazinin topoğrafyası, su durumu, iklimi, bitki örtüsü, zemini ve çevre kullanımı incelenip raporlanmalı."
+   },
+   {
+    "ad": "Doğal yaşam alanının korunması / onarımı",
+    "ozgun": "Protect or Restore Habitat",
+    "en": 2,
+    "sart": "Parsel alanının (bina izi dahil) en az %30'u yerli ya da iklime uygun bitkilerle düzenlenmeli; bozulan toprağın iyileştirildiği de belgelenmeli."
+   },
+   {
+    "ad": "Açık alan",
+    "ozgun": "Open Space",
+    "en": 1,
+    "sart": "Dış alan parselin en az %30'u olmalı ve bu dış alanın en az %25'i bitkili (çim hariç) ya da ağaç gölgeli olmalı."
+   },
+   {
+    "ad": "Yağmur suyu yönetimi",
+    "ozgun": "Rainwater Management",
+    "en": 3,
+    "sart": "Parselde düşen yağmurun belirli bir yüzdelik dilimdeki günlük yağış miktarı kadarı parselde tutulmalı (süzdürme, depolama, yeniden kullanım): 80'lik dilim 1, 85'lik 2, 90'lık 3 puan."
+   },
+   {
+    "ad": "Isı adası etkisinin azaltılması",
+    "ozgun": "Heat Island Reduction",
+    "en": 2,
+    "sart": "Sert zemin ve çatıların yeterli bölümü ısı yutmayan yüzeyle karşılanmalı: geçirgen / ızgaralı kaplama, gölgeleme, yüksek yansıtıcı çatı. Tek denklemle hesaplanır; sağlanırsa 2 puan."
+   },
+   {
+    "ad": "Işık kirliliğinin azaltılması",
+    "ozgun": "Light Pollution Reduction",
+    "en": 1,
+    "sart": "Dış armatürler yukarı ışık vermemeli, parsel dışına taşan ışık sınırlanmalı (armatür sınıflandırmasıyla)."
+   }
+  ]
+ },
+ {
+  "ad": "Su verimliliği",
+  "ozgun": "Water Efficiency",
+  "en": 11,
+  "on": [
+   {
+    "ad": "Dış mekân su kullanımında azaltma",
+    "ozgun": "Outdoor Water Use Reduction",
+    "sart": "Peyzaj sulamasında en az %30 azaltma."
+   },
+   {
+    "ad": "İç mekân su kullanımında azaltma",
+    "ozgun": "Indoor Water Use Reduction",
+    "sart": "Armatürlerle referans tüketime göre en az %20 azaltma."
+   },
+   {
+    "ad": "Bina su sayacı",
+    "ozgun": "Building-Level Water Metering",
+    "sart": "Binanın tüm içme suyu tüketimini ölçen sayaç."
+   }
+  ],
+  "kr": [
+   {
+    "ad": "Dış mekân su kullanımında azaltma",
+    "ozgun": "Outdoor Water Use Reduction",
+    "en": 2,
+    "sart": "Sulama gerektirmeyen peyzaj ya da sulamada içme suyu kullanımının yeterince azaltılması: 2 puana kadar."
+   },
+   {
+    "ad": "İç mekân su kullanımında azaltma",
+    "ozgun": "Indoor Water Use Reduction",
+    "en": 6,
+    "sart": "Klozet, pisuar ve bataryaların toplam tüketimi referansa göre azaltılır: %25 → 1, %30 → 2, %35 → 3, %40 → 4, %45 → 5, %50 → 6 puan. Yağmur suyu gibi içme suyu dışı kaynak kullanımı azaltmaya sayılır."
+   },
+   {
+    "ad": "Proses suyu kullanımının iyileştirilmesi",
+    "ozgun": "Optimize Process Water Use",
+    "en": 2,
+    "sart": "Soğutma kulesi, bulaşık makinesi gibi süreç ekipmanlarında su tasarrufu."
+   },
+   {
+    "ad": "Su sayaçları",
+    "ozgun": "Water Metering",
+    "en": 1,
+    "sart": "Bina sayacına ek olarak en az iki alt sistem (ör. sulama, yağmur suyu, sıcak su) ayrı sayaçla ölçülmeli."
+   }
+  ]
+ },
+ {
+  "ad": "Enerji ve atmosfer",
+  "ozgun": "Energy and Atmosphere",
+  "en": 33,
+  "on": [
+   {
+    "ad": "Temel devreye alma",
+    "ozgun": "Fundamental Commissioning and Verification",
+    "sart": "Mekanik, elektrik ve otomasyon sistemlerinin bağımsız biri tarafından test edilip doğrulanması."
+   },
+   {
+    "ad": "En düşük enerji performansı",
+    "ozgun": "Minimum Energy Performance",
+    "sart": "Referans binaya göre en az %5 enerji iyileştirmesi."
+   },
+   {
+    "ad": "Bina enerji sayacı",
+    "ozgun": "Building-Level Energy Metering",
+    "sart": "Binanın toplam enerji tüketimini ölçen sayaç."
+   },
+   {
+    "ad": "Temel soğutucu akışkan yönetimi",
+    "ozgun": "Fundamental Refrigerant Management",
+    "sart": "Ozon tabakasına zarar veren soğutucu akışkan kullanılmaması."
+   }
+  ],
+  "kr": [
+   {
+    "ad": "Gelişmiş devreye alma",
+    "ozgun": "Enhanced Commissioning",
+    "en": 6,
+    "sart": "Devreye alma uzmanı tasarım aşamasında atanır, sistemler teslimden sonra da izlenir (3–4 puan); bina kabuğu için ayrıca devreye alma yapılırsa +2."
+   },
+   {
+    "ad": "Enerji performansının iyileştirilmesi",
+    "ozgun": "Optimize Energy Performance",
+    "en": 18,
+    "sart": "Yıllık enerji benzetimiyle bina, ASHRAE 90.1 referans binasıyla karşılaştırılır. İyileşme oranına göre puan: %6 → 1, %10 → 3, %20 → 8, %29 → 12, %42 → 16, %50 → 18 (yeni yapı tablosu)."
+   },
+   {
+    "ad": "Gelişmiş enerji ölçümü",
+    "ozgun": "Advanced Energy Metering",
+    "en": 1,
+    "sart": "Binanın toplam enerjisinin %10'undan fazlasını kullanan her sistem ayrı sayaçla ölçülüp kaydedilmeli."
+   },
+   {
+    "ad": "Şebeke ile uyum (talep yönetimi)",
+    "ozgun": "Grid Harmonization",
+    "en": 2,
+    "sart": "Elektrik şirketinin talep azaltma programına katılım ya da pik saatte yük kaydırma kapasitesi."
+   },
+   {
+    "ad": "Yenilenebilir enerji",
+    "ozgun": "Renewable Energy",
+    "en": 5,
+    "sart": "Binada üretilen ya da sözleşmeyle satın alınan yenilenebilir elektriğin toplam tüketime oranına göre puan."
+   },
+   {
+    "ad": "Gelişmiş soğutucu akışkan yönetimi",
+    "ozgun": "Enhanced Refrigerant Management",
+    "en": 1,
+    "sart": "Soğutucu akışkan hiç kullanılmamalı ya da küresel ısınma etkisi çok düşük (doğal) akışkan seçilmeli."
+   }
+  ]
+ },
+ {
+  "ad": "Malzeme ve kaynaklar",
+  "ozgun": "Materials and Resources",
+  "en": 13,
+  "on": [
+   {
+    "ad": "Geri dönüştürülebilir atık depolama",
+    "ozgun": "Storage and Collection of Recyclables",
+    "sart": "Kâğıt, karton, cam, plastik, metal, pil ve elektronik atık için ayrı toplama yeri."
+   },
+   {
+    "ad": "İnşaat ve yıkım atığı yönetim planı",
+    "ozgun": "Construction and Demolition Waste Management Planning",
+    "sart": "Şantiye atığının en az 5 türünü ayrıştırma hedefi ve planı."
+   }
+  ],
+  "kr": [
+   {
+    "ad": "Bina yaşam döngüsü etkisinin azaltılması",
+    "ozgun": "Building Life-Cycle Impact Reduction",
+    "en": 5,
+    "sart": "Tüm bina yaşam döngüsü analizi yapılır ve referans binaya göre küresel ısınma etkisi dahil üç etki kategorisinde azalma gösterilir: analiz 1, %5–10 azalma 2–3, ≥ %20 azalma 4 puan (5. puan eski yapının yeniden kullanımı içindir)."
+   },
+   {
+    "ad": "Çevresel ürün beyanı olan malzemeler",
+    "ozgun": "Environmental Product Declarations",
+    "en": 2,
+    "sart": "En az 5 farklı üreticiden en az 20 üründe üçüncü taraf onaylı çevresel ürün beyanı olmalı."
+   },
+   {
+    "ad": "Ham madde kaynağı",
+    "ozgun": "Sourcing of Raw Materials",
+    "en": 2,
+    "sart": "Kalıcı malzeme bedelinin %15'i (1 puan) ya da %30'u (2 puan) sorumlu kaynaktan olmalı: FSC sertifikalı ahşap, geri dönüştürülmüş içerik, yeniden kullanılmış ya da biyolojik malzeme."
+   },
+   {
+    "ad": "Malzeme içerikleri",
+    "ozgun": "Material Ingredients",
+    "en": 2,
+    "sart": "En az 20 üründe içerik beyanı (sağlık ürün beyanı vb.) ya da zararlı madde içermediğinin belgesi."
+   },
+   {
+    "ad": "İnşaat ve yıkım atığı yönetimi",
+    "ozgun": "Construction and Demolition Waste Management",
+    "en": 2,
+    "sart": "Şantiye atığının %50'si (3 tür) geri kazanılırsa 1, %75'i (4 tür) ya da toplam atık ≤ 12,2 kg/m² ise 2 puan."
+   }
+  ]
+ },
+ {
+  "ad": "İç mekân çevre kalitesi",
+  "ozgun": "Indoor Environmental Quality",
+  "en": 16,
+  "on": [
+   {
+    "ad": "En düşük iç hava kalitesi",
+    "ozgun": "Minimum Indoor Air Quality Performance",
+    "sart": "Taze hava miktarı standartlara uygun olmalı."
+   },
+   {
+    "ad": "Sigara dumanı kontrolü",
+    "ozgun": "Environmental Tobacco Smoke Control",
+    "sart": "Bina içinde ve kapı / pencere / hava alışına 8 m mesafede sigara içilmemeli."
+   }
+  ],
+  "kr": [
+   {
+    "ad": "İç hava kalitesinin artırılması",
+    "ozgun": "Enhanced Indoor Air Quality Strategies",
+    "en": 2,
+    "sart": "Seçenek 1 (1 puan): girişte en az 3 m paspas ızgarası, kirli odalardan egzoz, F7 sınıfı filtre. Seçenek 2 (1 puan): ek önlem, ör. CO2 izleme."
+   },
+   {
+    "ad": "Düşük salımlı malzemeler",
+    "ozgun": "Low-Emitting Materials",
+    "en": 3,
+    "sart": "Boya ve kaplama, yapıştırıcı, döşeme, kompozit ahşap, duvar / tavan, yalıtım ürünleri düşük uçucu madde (VOC) sınırlarını sağlamalı; sağlayan kategori sayısına göre 1–3 puan."
+   },
+   {
+    "ad": "İnşaat dönemi iç hava kalitesi planı",
+    "ozgun": "Construction Indoor Air Quality Management Plan",
+    "en": 1,
+    "sart": "Şantiyede malzemeyi nemden koruma, kanalları kapalı tutma, sigara yasağı ve toz kontrolü planı."
+   },
+   {
+    "ad": "İç hava kalitesi ölçümü",
+    "ozgun": "Indoor Air Quality Assessment",
+    "en": 2,
+    "sart": "Kullanımdan önce taze havayla yıkama (1 puan) ya da hava kalitesi ölçümü (2 puan)."
+   },
+   {
+    "ad": "Isıl konfor",
+    "ozgun": "Thermal Comfort",
+    "en": 1,
+    "sart": "Konfor standardına göre tasarım ve çalışanların en az %50'sine kişisel ısıl kontrol (açılabilir pencere de sayılır)."
+   },
+   {
+    "ad": "İç aydınlatma",
+    "ozgun": "Interior Lighting",
+    "en": 2,
+    "sart": "Çalışanların %90'ına kişisel ışık kontrolü (1 puan) ve parlama, renk, yüzey yansıtması gibi aydınlatma kalitesi önlemlerinden 4'ü (1 puan)."
+   },
+   {
+    "ad": "Gün ışığı",
+    "ozgun": "Daylight",
+    "en": 3,
+    "sart": "Yıllık gün ışığı benzetimi: sürekli kullanılan alanların %40 / %55 / %75'i yılın yarısında 300 lux'e ulaşırsa 1 / 2 / 3 puan (aşırı doğrudan güneş sınırıyla)."
+   },
+   {
+    "ad": "Nitelikli manzara",
+    "ozgun": "Quality Views",
+    "en": 1,
+    "sart": "Sürekli kullanılan alanların %75'inden dışarıya doğrudan görüş olmalı."
+   },
+   {
+    "ad": "Akustik performans",
+    "ozgun": "Acoustic Performance",
+    "en": 1,
+    "sart": "Tesisat gürültüsü, mekânlar arası ses yalıtımı ve yankı süresi için ölçütler sağlanmalı."
+   }
+  ]
+ },
+ {
+  "ad": "Yenilik",
+  "ozgun": "Innovation",
+  "en": 6,
+  "on": [],
+  "kr": [
+   {
+    "ad": "Yenilik",
+    "ozgun": "Innovation",
+    "en": 5,
+    "sart": "LEED'de olmayan bir önlem, bir kredide eşiğin çok üstüne çıkma (örnek performans) ya da LEED deneme kredileri: her biri 1 puan, en çok 5."
+   },
+   {
+    "ad": "LEED uzmanı",
+    "ozgun": "LEED Accredited Professional",
+    "en": 1,
+    "sart": "Proje ekibinde LEED AP unvanlı bir üye bulunmalı."
+   }
+  ]
+ },
+ {
+  "ad": "Bölgesel öncelik",
+  "ozgun": "Regional Priority",
+  "en": 4,
+  "on": [],
+  "kr": [
+   {
+    "ad": "Bölgesel öncelik",
+    "ozgun": "Regional Priority",
+    "en": 4,
+    "sart": "USGBC'nin her bölge için belirlediği 6 öncelikli krediden sağlananlar için kredi başına +1 (en çok 4)."
+   }
+  ]
+ }
+]
