@@ -1,5 +1,8 @@
 # LEED puan hesaplayıcı
 
+
+**Canlı site:** https://x-r1.github.io/leed-puan-hesaplayici/
+
 LEED v4.1 Yeni Yapı (BD+C) puanlamasını Türkçe, soru soru yapmaya yarayan tek sayfalık bir araç.
 
 Her kredinin şartını okursun, projen için puanını seçersin, ön koşulları işaretlersin ve istersen gerekçeni not edersin. Toplam puan, sertifika seviyesi ve kategori özeti anında hesaplanır.
